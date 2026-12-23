@@ -1,0 +1,40 @@
+name: Download player images
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'players.json'
+      - 'download_images.py'
+      - 'requirements.txt'
+
+permissions:
+  contents: write
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Download player images
+        run: python download_images.py
+
+      - name: Save downloaded images
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add photos/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Download player images'
+            git push
+          fi

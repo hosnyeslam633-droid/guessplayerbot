@@ -1,393 +1,121 @@
-[
+  ,
   {
-    "name": "Gavi",
-    "answers": [
-      "جافي",
-      "غافي",
-      "gavi"
-    ],
-    "wiki": "Gavi (footballer)",
-    "image": "gavi.jpg"
+    "name": "Antoine Griezmann", "answers": ["أنطوان جريزمان", "جريزمان", "griezmann"], "wiki": "Antoine Griezmann", "image": "griezmann.jpg"
   },
   {
-    "name": "Pedri",
-    "answers": [
-      "بيدري",
-      "pedri"
-    ],
-    "wiki": "Pedri",
-    "image": "pedri.jpg"
+    "name": "Jamal Musiala", "answers": ["جمال موسيالا", "موسيالا", "musiala"], "wiki": "Jamal Musiala", "image": "musiala.jpg"
   },
   {
-    "name": "Raphinha",
-    "answers": [
-      "رافينيا",
-      "رافينيا دياز",
-      "raphinha"
-    ],
-    "wiki": "Raphinha",
-    "image": "raphinha.jpg"
+    "name": "Florian Wirtz", "answers": ["فلوريان فيرتز", "فيرتز", "wirtz"], "wiki": "Florian Wirtz", "image": "wirtz.jpg"
   },
   {
-    "name": "Lamine Yamal",
-    "answers": [
-      "لامين يامال",
-      "يامال",
-      "lamine yamal",
-      "yamal"
-    ],
-    "wiki": "Lamine Yamal",
-    "image": "yamal.jpg"
+    "name": "Khvicha Kvaratskhelia", "answers": ["كفاراتسخيليا", "كفارا", "kvaratskhelia"], "wiki": "Khvicha Kvaratskhelia", "image": "kvaratskhelia.jpg"
   },
   {
-    "name": "Robert Lewandowski",
-    "answers": [
-      "روبرت ليفاندوفسكي",
-      "ليفاندوفسكي",
-      "lewandowski"
-    ],
-    "wiki": "Robert Lewandowski",
-    "image": "lewandowski.jpg"
+    "name": "Julian Alvarez", "answers": ["جوليان ألفاريز", "ألفاريز", "julian alvarez"], "wiki": "Julián Álvarez", "image": "alvarez.jpg"
   },
   {
-    "name": "Frenkie de Jong",
-    "answers": [
-      "فرينكي دي يونج",
-      "دي يونج",
-      "de jong"
-    ],
-    "wiki": "Frenkie de Jong",
-    "image": "dejong.jpg"
+    "name": "Paulo Dybala", "answers": ["باولو ديبالا", "ديبالا", "dybala"], "wiki": "Paulo Dybala", "image": "dybala.jpg"
   },
   {
-    "name": "Dani Olmo",
-    "answers": [
-      "داني أولمو",
-      "اولمو",
-      "dani olmo"
-    ],
-    "wiki": "Dani Olmo",
-    "image": "olmo.jpg"
+    "name": "Luis Diaz", "answers": ["لويس دياز", "دياز", "luis diaz"], "wiki": "Luis Díaz", "image": "diaz.jpg"
   },
   {
-    "name": "Ronald Araujo",
-    "answers": [
-      "رونالد أراوخو",
-      "اراوخو",
-      "araujo"
-    ],
-    "wiki": "Ronald Araújo",
-    "image": "araujo.jpg"
+    "name": "Cole Palmer", "answers": ["كول بالمر", "بالمر", "cole palmer"], "wiki": "Cole Palmer", "image": "palmer.jpg"
   },
   {
-    "name": "Jules Kounde",
-    "answers": [
-      "جول كوندي",
-      "كوندي",
-      "kounde"
-    ],
-    "wiki": "Jules Koundé",
-    "image": "kounde.jpg"
+    "name": "Rodri", "answers": ["رودري", "رودري هيرنانديز", "rodri"], "wiki": "Rodri (footballer, born 1996)", "image": "rodri.jpg"
   },
   {
-    "name": "Ferran Torres",
-    "answers": [
-      "فيران توريس",
-      "فيران",
-      "ferran torres"
-    ],
-    "wiki": "Ferran Torres",
-    "image": "ferran.jpg"
+    "name": "Bernardo Silva", "answers": ["برناردو سيلفا", "برناردو", "bernardo silva"], "wiki": "Bernardo Silva", "image": "bernardo.jpg"
   },
   {
-    "name": "Thibaut Courtois",
-    "answers": [
-      "تيبو كورتوا",
-      "كورتوا",
-      "courtois"
-    ],
-    "wiki": "Thibaut Courtois",
-    "image": "courtois.jpg"
+    "name": "Rafael Leao", "answers": ["رافاييل لياو", "لياو", "rafael leao"], "wiki": "Rafael Leão", "image": "leao.jpg"
   },
   {
-    "name": "Jude Bellingham",
-    "answers": [
-      "جود بيلينجهام",
-      "بيلينجهام",
-      "bellingham"
-    ],
-    "wiki": "Jude Bellingham",
-    "image": "bellingham.jpg"
+    "name": "Angel Di Maria", "answers": ["أنخيل دي ماريا", "دي ماريا", "di maria"], "wiki": "Ángel Di María", "image": "dimaria.jpg"
   },
   {
-    "name": "Vinicius Junior",
-    "answers": [
-      "فينيسيوس جونيور",
-      "فينيسيوس",
-      "vinicius"
-    ],
-    "wiki": "Vinícius Júnior",
-    "image": "vinicius.jpg"
+    "name": "Luis Suarez", "answers": ["لويس سواريز", "سواريز", "luis suarez"], "wiki": "Luis Suárez", "image": "suarez.jpg"
   },
   {
-    "name": "Kylian Mbappe",
-    "answers": [
-      "كيليان مبابي",
-      "مبابي",
-      "mbappe"
-    ],
-    "wiki": "Kylian Mbappé",
-    "image": "mbappe.jpg"
+    "name": "Luka Modric", "answers": ["لوكا مودريتش", "مودريتش", "modric"], "wiki": "Luka Modrić", "image": "modric.jpg"
   },
   {
-    "name": "Federico Valverde",
-    "answers": [
-      "فيديريكو فالفيردي",
-      "فالفيردي",
-      "valverde"
-    ],
-    "wiki": "Federico Valverde",
-    "image": "valverde.jpg"
+    "name": "Sadio Mane", "answers": ["ساديو ماني", "ماني", "sadio mane"], "wiki": "Sadio Mané", "image": "mane.jpg"
   },
   {
-    "name": "Rodrygo",
-    "answers": [
-      "رودريجو",
-      "رودريغو",
-      "rodrygo"
-    ],
-    "wiki": "Rodrygo",
-    "image": "rodrygo.jpg"
+    "name": "Ronaldinho", "answers": ["رونالدينيو", "رونالدينهو", "ronaldinho"], "wiki": "Ronaldinho", "image": "ronaldinho.jpg"
   },
   {
-    "name": "Arda Guler",
-    "answers": [
-      "أردا جولر",
-      "جولر",
-      "arda guler"
-    ],
-    "wiki": "Arda Güler",
-    "image": "guler.jpg"
+    "name": "Zinedine Zidane", "answers": ["زين الدين زيدان", "زيدان", "zidane"], "wiki": "Zinedine Zidane", "image": "zidane.jpg"
   },
   {
-    "name": "Mohamed Salah",
-    "answers": [
-      "محمد صلاح",
-      "صلاح",
-      "mohamed salah",
-      "salah"
-    ],
-    "wiki": "Mohamed Salah",
-    "image": "salah.jpg"
+    "name": "Ronaldo Nazario", "answers": ["رونالدو البرازيلي", "الظاهرة", "رونالدو نازاريو", "ronaldo nazario"], "wiki": "Ronaldo (Brazilian footballer)", "image": "ronaldonazario.jpg"
   },
   {
-    "name": "Virgil van Dijk",
-    "answers": [
-      "فيرجيل فان دايك",
-      "فان دايك",
-      "van dijk"
-    ],
-    "wiki": "Virgil van Dijk",
-    "image": "vandijk.jpg"
+    "name": "Kaka", "answers": ["كاكا", "kaka"], "wiki": "Kaká", "image": "kaka.jpg"
   },
   {
-    "name": "Alisson Becker",
-    "answers": [
-      "أليسون بيكر",
-      "أليسون",
-      "alisson"
-    ],
-    "wiki": "Alisson Becker",
-    "image": "alisson.jpg"
+    "name": "Andrea Pirlo", "answers": ["أندريا بيرلو", "بيرلو", "pirlo"], "wiki": "Andrea Pirlo", "image": "pirlo.jpg"
   },
   {
-    "name": "Alexis Mac Allister",
-    "answers": [
-      "أليكسيس ماك أليستر",
-      "ماك أليستر",
-      "mac allister"
-    ],
-    "wiki": "Alexis Mac Allister",
-    "image": "macallister.jpg"
+    "name": "Francesco Totti", "answers": ["فرانشيسكو توتي", "توتي", "totti"], "wiki": "Francesco Totti", "image": "totti.jpg"
   },
   {
-    "name": "Darwin Nunez",
-    "answers": [
-      "داروين نونيز",
-      "نونيز",
-      "darwin nunez"
-    ],
-    "wiki": "Darwin Núñez",
-    "image": "nunez.jpg"
+    "name": "David Beckham", "answers": ["ديفيد بيكهام", "بيكهام", "beckham"], "wiki": "David Beckham", "image": "beckham.jpg"
   },
   {
-    "name": "Kevin De Bruyne",
-    "answers": [
-      "كيفن دي بروين",
-      "دي بروين",
-      "de bruyne"
-    ],
-    "wiki": "Kevin De Bruyne",
-    "image": "debruyne.jpg"
+    "name": "Thierry Henry", "answers": ["تييري هنري", "هنري", "thierry henry"], "wiki": "Thierry Henry", "image": "henry.jpg"
   },
   {
-    "name": "Erling Haaland",
-    "answers": [
-      "إيرلينج هالاند",
-      "هالاند",
-      "haaland"
-    ],
-    "wiki": "Erling Haaland",
-    "image": "haaland.jpg"
+    "name": "Diego Maradona", "answers": ["دييغو مارادونا", "مارادونا", "maradona"], "wiki": "Diego Maradona", "image": "maradona.jpg"
   },
   {
-    "name": "Phil Foden",
-    "answers": [
-      "فيل فودين",
-      "فودين",
-      "foden"
-    ],
-    "wiki": "Phil Foden",
-    "image": "foden.jpg"
+    "name": "Pele", "answers": ["بيليه", "pele"], "wiki": "Pelé", "image": "pele.jpg"
   },
   {
-    "name": "Bukayo Saka",
-    "answers": [
-      "بوكايو ساكا",
-      "ساكا",
-      "saka"
-    ],
-    "wiki": "Bukayo Saka",
-    "image": "saka.jpg"
+    "name": "Xavi", "answers": ["تشافي", "تشافي هيرنانديز", "xavi"], "wiki": "Xavi", "image": "xavi.jpg"
   },
   {
-    "name": "Martin Odegaard",
-    "answers": [
-      "مارتن أوديجارد",
-      "أوديجارد",
-      "odegaard"
-    ],
-    "wiki": "Martin Ødegaard",
-    "image": "odegaard.jpg"
+    "name": "Andres Iniesta", "answers": ["أندريس إنييستا", "إنييستا", "iniesta"], "wiki": "Andrés Iniesta", "image": "iniesta.jpg"
   },
   {
-    "name": "Declan Rice",
-    "answers": [
-      "ديكلان رايس",
-      "رايس",
-      "declan rice"
-    ],
-    "wiki": "Declan Rice",
-    "image": "rice.jpg"
+    "name": "Carles Puyol", "answers": ["كارليس بويول", "بويول", "puyol"], "wiki": "Carles Puyol", "image": "puyol.jpg"
   },
   {
-    "name": "Bruno Fernandes",
-    "answers": [
-      "برونو فيرنانديز",
-      "برونو",
-      "bruno fernandes"
-    ],
-    "wiki": "Bruno Fernandes",
-    "image": "bruno.jpg"
+    "name": "Gianluigi Buffon", "answers": ["جانلويجي بوفون", "بوفون", "buffon"], "wiki": "Gianluigi Buffon", "image": "buffon.jpg"
   },
   {
-    "name": "Marcus Rashford",
-    "answers": [
-      "ماركوس راشفورد",
-      "راشفورد",
-      "rashford"
-    ],
-    "wiki": "Marcus Rashford",
-    "image": "rashford.jpg"
+    "name": "Paolo Maldini", "answers": ["باولو مالديني", "مالديني", "maldini"], "wiki": "Paolo Maldini", "image": "maldini.jpg"
   },
   {
-    "name": "Cristiano Ronaldo",
-    "answers": [
-      "كريستيانو رونالدو",
-      "رونالدو",
-      "cr7",
-      "ronaldo"
-    ],
-    "wiki": "Cristiano Ronaldo",
-    "image": "ronaldo.jpg"
+    "name": "Roberto Carlos", "answers": ["روبرتو كارلوس", "كارلوس", "roberto carlos"], "wiki": "Roberto Carlos (footballer, born 1973)", "image": "robertocarlos.jpg"
   },
   {
-    "name": "Lionel Messi",
-    "answers": [
-      "ليونيل ميسي",
-      "ميسي",
-      "messi"
-    ],
-    "wiki": "Lionel Messi",
-    "image": "messi.jpg"
+    "name": "Cafu", "answers": ["كافو", "cafu"], "wiki": "Cafu", "image": "cafu.jpg"
   },
   {
-    "name": "Neymar",
-    "answers": [
-      "نيمار",
-      "neymar"
-    ],
-    "wiki": "Neymar",
-    "image": "neymar.jpg"
+    "name": "Rivaldo", "answers": ["ريفالدو", "rivaldo"], "wiki": "Rivaldo", "image": "rivaldo.jpg"
   },
   {
-    "name": "Omar Marmoush",
-    "answers": [
-      "عمر مرموش",
-      "مرموش",
-      "marmoush"
-    ],
-    "wiki": "Omar Marmoush",
-    "image": "marmoush.jpg"
+    "name": "Luis Figo", "answers": ["لويس فيغو", "فيغو", "figo"], "wiki": "Luís Figo", "image": "figo.jpg"
   },
   {
-    "name": "Achraf Hakimi",
-    "answers": [
-      "أشرف حكيمي",
-      "حكيمي",
-      "hakimi"
-    ],
-    "wiki": "Achraf Hakimi",
-    "image": "hakimi.jpg"
+    "name": "Didier Drogba", "answers": ["ديدييه دروغبا", "دروغبا", "drogba"], "wiki": "Didier Drogba", "image": "drogba.jpg"
   },
   {
-    "name": "Victor Osimhen",
-    "answers": [
-      "فيكتور أوسيمين",
-      "أوسيمين",
-      "osimhen"
-    ],
-    "wiki": "Victor Osimhen",
-    "image": "osimhen.jpg"
+    "name": "Samuel Eto'o", "answers": ["صامويل إيتو", "إيتو", "etoo"], "wiki": "Samuel Eto'o", "image": "etoo.jpg"
   },
   {
-    "name": "Lautaro Martinez",
-    "answers": [
-      "لاوتارو مارتينيز",
-      "لاوتارو",
-      "lautaro"
-    ],
-    "wiki": "Lautaro Martínez",
-    "image": "lautaro.jpg"
+    "name": "Wayne Rooney", "answers": ["واين روني", "روني", "rooney"], "wiki": "Wayne Rooney", "image": "rooney.jpg"
   },
   {
-    "name": "Son Heung-min",
-    "answers": [
-      "سون هيونج مين",
-      "سون",
-      "son"
-    ],
-    "wiki": "Son Heung-min",
-    "image": "son.jpg"
+    "name": "Steven Gerrard", "answers": ["ستيفن جيرارد", "جيرارد", "gerrard"], "wiki": "Steven Gerrard", "image": "gerrard.jpg"
   },
   {
-    "name": "Harry Kane",
-    "answers": [
-      "هاري كين",
-      "كين",
-      "harry kane"
-    ],
-    "wiki": "Harry Kane",
-    "image": "kane.jpg"
+    "name": "Frank Lampard", "answers": ["فرانك لامبارد", "لامبارد", "lampard"], "wiki": "Frank Lampard", "image": "lampard.jpg"
+  },
+  {
+    "name": "Paul Scholes", "answers": ["بول سكولز", "سكولز", "scholes"], "wiki": "Paul Scholes", "image": "scholes.jpg"
   }
-]

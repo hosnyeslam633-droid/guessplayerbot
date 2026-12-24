@@ -23,6 +23,7 @@ DB_FILE = BASE_DIR / "scores.db"
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 
 ACTIVE_GAMES = {}
+PLAYER_BAGS = {}
 
 
 def normalize(text):
@@ -41,24 +42,36 @@ def load_players():
         source = json.load(f)
 
     result = []
+    seen = set()
 
     for p in source:
-        path = PHOTOS_DIR / p["image"]
+        name = p.get("name", "").strip()
+        image_name = p.get("image", "")
+
+        if not name or not image_name:
+            continue
+
+        if name.lower() in seen:
+            continue
+
+        path = PHOTOS_DIR / image_name
 
         if not path.is_file():
             continue
 
         answers = set(
             normalize(x)
-            for x in [p["name"], *p.get("answers", [])]
+            for x in [name, *p.get("answers", [])]
             if isinstance(x, str) and x.strip()
         )
 
         result.append({
-            "name": p["name"],
+            "name": name,
             "image": path,
             "answers": answers
         })
+
+        seen.add(name.lower())
 
     return result
 
@@ -104,6 +117,29 @@ def add_point(chat_id, user):
         ).fetchone()[0]
 
 
+def get_next_player(chat_id, players):
+    bag = PLAYER_BAGS.get(chat_id, [])
+
+    if not bag:
+        bag = players.copy()
+        random.shuffle(bag)
+
+        last_player = ACTIVE_GAMES.get(chat_id)
+        if last_player and len(bag) > 1:
+            bag = [
+                p for p in bag
+                if p["name"] != last_player["name"]
+            ] + [
+                p for p in bag
+                if p["name"] == last_player["name"]
+            ]
+
+    player = bag.pop()
+    PLAYER_BAGS[chat_id] = bag
+
+    return player
+
+
 async def start_game(update, context):
     chat_id = update.effective_chat.id
     msg = update.effective_message
@@ -119,14 +155,7 @@ async def start_game(update, context):
         await msg.reply_text("مفيش صور جاهزة للاعبين.")
         return
 
-    old = ACTIVE_GAMES.get(chat_id)
-
-    choices = [
-        p for p in players
-        if not old or p["name"] != old["name"]
-    ]
-
-    player = random.choice(choices or players)
+    player = get_next_player(chat_id, players)
 
     ACTIVE_GAMES[chat_id] = player
 
@@ -147,25 +176,20 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat_id = update.effective_chat.id
     text = normalize(msg.text)
 
-    # الكلمة السرية لبدء جولة جديدة
     if text == "لاعب":
         await start_game(update, context)
         return
 
-    # تجاهل أي رسالة لو مفيش تحدي شغال
     player = ACTIVE_GAMES.get(chat_id)
 
     if not player:
         return
 
-    # تجاهل الإجابات الغلط بدون أي رد
     if text not in player["answers"]:
         return
 
-    # الإجابة صحيحة
     points = add_point(chat_id, user)
 
-    # إنهاء الجولة
     ACTIVE_GAMES.pop(chat_id, None)
 
     await msg.reply_text(
@@ -182,7 +206,6 @@ def main():
 
     app = ApplicationBuilder().token(BOT_TOKEN).build()
 
-    # البوت يستقبل الرسائل النصية فقط
     app.add_handler(
         MessageHandler(
             filters.TEXT & ~filters.COMMAND,
